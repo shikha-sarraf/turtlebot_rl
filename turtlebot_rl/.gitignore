@@ -1,3 +1,11 @@
 __pycache__/
 logs/
 *.pyc
+scripts/models/*_backup_*.zip
+scripts/models/checkpoints/
+logs/
+*.pyc
+__pycache__/
+.vscode/
+*.save
+*.bak
